@@ -1,2 +1,5 @@
-# ios-pr1
-VUT FIT 2020/21 IOS Project 1 - Tradelog parsing with Shell Script
+# INC - Operační Systémy - Operating Systems
+## Project 1 - Trade log parsing in Shell script
+Academic year: 2020-2021
+
+Author: Jakub Šediba
